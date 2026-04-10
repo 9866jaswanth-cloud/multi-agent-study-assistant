@@ -21,23 +21,8 @@ A Streamlit-based AI study assistant that helps students learn from their upload
 - **Framework**: LangChain + OpenAI Python SDK
 
 ## Architecture Diagram
-
-```mermaid
-graph TD
-    A[User] --> B[Streamlit App<br/>app.py]
-    B --> C[Upload PDF]
-    C --> D[Process PDF<br/>Split into chunks]
-    D --> E[Embed chunks<br/>Google Gemini API]
-    E --> F[Store in FAISS<br/>Vector Store]
-    B --> G[User Actions<br/>Summarize / Ask / Quiz]
-    G --> H[StudyEngine<br/>engine.py]
-    H --> I[Retrieve relevant chunks<br/>from FAISS]
-    I --> J[Generate response<br/>Groq LLM API]
-    J --> B
-    H --> K[If quiz miss:<br/>Research Agent<br/>Serper API]
-    K --> L[Find resources]
-    L --> B
-```
+g
+![alt text](image.png)
 
 ## Prerequisites
 
@@ -221,4 +206,6 @@ For issues or questions:
 
 ---
 
-**Happy studying!** 📚✨
+## video Demo
+https://drive.google.com/file/d/1TVw5Kl3miCByQ4V1cupkN3dlPCxZeaT7/view?usp=sharing
+
